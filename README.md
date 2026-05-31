@@ -2,7 +2,7 @@
 
 ## Student Information
 
-Name: Junio, Raiza V.
+Name: Artezuela, Renalyn P. 
 
 Course: BSIT WMT 3-1
 
@@ -36,7 +36,7 @@ A Laravel-based Todo App System that allows users to:
 
 1. Clone Repository
 
-git clone https://github.com/raii18/todo-app.git
+git clone https://github.com/renn-jpg/todo-app.git
 
 2. Install Dependencies
 
@@ -52,4 +52,4 @@ php artisan serve
 
 ## Repository Link
 
-https://github.com/raii18/todo-app
+https://github.com/renn-jpg/todo-app
